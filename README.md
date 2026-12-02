@@ -1,10 +1,10 @@
-# Pods Kaimana V2.5
+# Pods Kaimana V2.7
 
 My kaimana code base is the most feature rich version available. Almost completely rewritten over the original version supplied by Paradise Arcade it provides a host of cool effects as well as bug fixes and better hardware support
 
 Trailer for v2.0 features <a href="https://youtu.be/K5yb3yD0kEQ">Youtube link</a>
 
-NEW FOR V2.5
+NEW FOR V2.7
 - Web page GUI for creating, editing and setting characters/profiles
 
 Please read the following for information. The further you go the more advanced it gets. Everyone should read to at least the end of the Special Button combos section and the Final Comments at the end.
